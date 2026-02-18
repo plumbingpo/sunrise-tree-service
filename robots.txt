@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sunrisetreeguys.com/sitemap.xml
